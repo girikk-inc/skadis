@@ -5,6 +5,8 @@
 
 [Otwórz generator](https://girikk-inc.github.io/skadis/)
 
+Możesz zabudować całą wnękę lub tylko fragment ściany nad biurkiem. Generator dobiera wymiary paneli do stołu drukarki i zachowuje równy rozstaw otworów na akcesoria SKÅDIS także na łączeniach. Z przodu sprawdzisz przebieg łączeń, a z tyłu rozmieszczenie mocowań.
+
 Podaj wymiary ściany, wybierz drukarkę i dyszę, pobierz 3MF oraz plan wiercenia. Obliczenia odbywają się w przeglądarce. Otwórz 3MF jako projekt w Bambu Studio i sprawdź ustawienia przed cięciem.
 
 16 języków · 15 profili drukarek Bambu Lab · mm / in · Ponad 36 stołów — ZIP

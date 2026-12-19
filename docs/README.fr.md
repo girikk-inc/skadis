@@ -5,6 +5,8 @@
 
 [Ouvrir le générateur](https://girikk-inc.github.io/skadis/)
 
+Aménagez une niche entière ou juste le mur au-dessus du bureau. Le générateur adapte chaque panneau au plateau de votre imprimante et conserve un espacement régulier des fentes pour accessoires SKÅDIS entre les panneaux. La vue de face montre les jonctions et la vue arrière les points de fixation.
+
 Saisissez les dimensions du mur, choisissez l’imprimante et la buse, puis téléchargez le 3MF et le plan de perçage. Le calcul se fait dans le navigateur. Ouvrez le 3MF comme projet dans Bambu Studio et vérifiez les réglages avant le tranchage.
 
 16 langues · 15 profils d’imprimantes Bambu Lab · mm / in · Plus de 36 plateaux — ZIP

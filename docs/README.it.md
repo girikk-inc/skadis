@@ -5,6 +5,8 @@
 
 [Apri il generatore](https://girikk-inc.github.io/skadis/)
 
+Puoi rivestire una nicchia intera o solo lo spazio sopra la scrivania. Il generatore adatta ogni pannello al piano di stampa e mantiene costante il passo delle asole per accessori SKÅDIS anche in corrispondenza delle giunzioni. L’anteprima mostra le giunzioni sul davanti e i punti di fissaggio sul retro.
+
 Inserisci le dimensioni della parete, scegli stampante e ugello e scarica il 3MF e lo schema di foratura. Il calcolo avviene nel browser. Apri il 3MF come progetto in Bambu Studio e controlla le impostazioni prima dello slicing.
 
 16 lingue · 15 profili per stampanti Bambu Lab · mm / in · Oltre 36 piatti — ZIP

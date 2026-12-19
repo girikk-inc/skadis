@@ -5,7 +5,7 @@
 
 [Open the generator](https://girikk-inc.github.io/skadis/)
 
-Enter the wall width and height, choose a printer and nozzle, then download the multi-plate 3MF and the drilling guide. The layout is calculated locally in your browser. The generator supports millimetres and fractional inches, 16 languages and 15 Bambu Lab printer profiles.
+Measure the space above your desk or inside an alcove and set the margins. The generator sizes each panel to fit your printer’s build plate, keeping the slots for SKÅDIS accessories on the same grid across panel joints. Switch between front and back views to check the seams and mounting points before downloading the 3MF and drilling guide. The generator supports millimetres and fractional inches, 16 languages and 15 Bambu Lab printer profiles.
 
 Open the 3MF **as a project** in Bambu Studio. Check the selected machine, nozzle and print settings before slicing. Projects with more than 36 plates are split into a ZIP archive. Test a joint and the fit of your accessories before printing the whole wall.
 

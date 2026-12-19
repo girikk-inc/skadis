@@ -5,6 +5,8 @@
 
 [Abrir o gerador](https://girikk-inc.github.io/skadis/)
 
+Você pode aproveitar um nicho inteiro ou apenas a parede acima da mesa. O gerador ajusta cada painel à mesa de impressão e mantém o espaçamento das ranhuras para acessórios SKÅDIS entre os painéis. A vista frontal mostra as junções e a traseira mostra os pontos de fixação.
+
 Informe as medidas da parede, escolha a impressora e o bico e baixe o 3MF e o guia de furação. O cálculo ocorre no navegador. Abra o 3MF como projeto no Bambu Studio e confira os ajustes antes de fatiar.
 
 16 idiomas · 15 perfis de impressoras Bambu Lab · mm / in · Mais de 36 mesas — ZIP

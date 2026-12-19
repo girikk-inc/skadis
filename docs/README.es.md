@@ -5,6 +5,8 @@
 
 [Abrir el generador](https://girikk-inc.github.io/skadis/)
 
+Puedes aprovechar todo el hueco de una pared o solo el espacio sobre el escritorio. El generador ajusta cada panel a la base de impresión y mantiene la separación de las ranuras para accesorios SKÅDIS entre paneles. La vista frontal muestra las juntas y la trasera, los puntos de fijación.
+
 Introduce las medidas de la pared, elige impresora y boquilla y descarga el 3MF y la guía de perforación. El cálculo se realiza en el navegador. Abre el 3MF como proyecto en Bambu Studio y revisa los ajustes antes de laminar.
 
 16 idiomas · 15 perfiles de impresora de Bambu Lab · mm / in · Más de 36 placas — ZIP

@@ -5,6 +5,8 @@
 
 [Oluşturucuyu aç](https://girikk-inc.github.io/skadis/)
 
+Bir duvar girintisinin tamamını veya yalnızca masanızın üzerindeki alanı kullanabilirsiniz. Her panel yazıcınızın tablasına sığacak şekilde boyutlandırılır. SKÅDIS aksesuarları için açılan yuvaların aralığı birleşim yerlerinde de aynı kalır. Ön görünümde birleşim yerlerini, arka görünümde bağlantı noktalarını inceleyebilirsiniz.
+
 Duvar ölçülerini girin, yazıcıyı ve nozulu seçip 3MF dosyasını ve delme planını indirin. Hesaplama tarayıcıda yapılır. 3MF dosyasını Bambu Studio’da proje olarak açıp dilimlemeden önce ayarları kontrol edin.
 
 16 dil · Bambu Lab 15 yazıcı profili · mm / in · 36’dan fazla tabla — ZIP

@@ -5,6 +5,8 @@
 
 [Generator öffnen](https://girikk-inc.github.io/skadis/)
 
+Ob über dem Schreibtisch oder in einer Nische, die Lochwand lässt sich an den verfügbaren Platz anpassen. Jede Platte passt auf das Druckbett, und das Raster für SKÅDIS-Zubehör bleibt über die Fugen hinweg gleich. Die Vorschau zeigt vorne die Fugen und hinten die Befestigungspunkte.
+
 Wandmaße eingeben, Drucker und Düse wählen und 3MF und Bohrplan herunterladen. Die Berechnung erfolgt im Browser. Die 3MF in Bambu Studio als Projekt öffnen und vor dem Slicen die Einstellungen prüfen.
 
 16 Sprachen · 15 Druckerprofile für Bambu Lab · mm / in · Über 36 Druckplatten — ZIP
