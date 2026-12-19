@@ -1,4 +1,4 @@
-[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
 # SKÅDIS · [パネル作成ツール](https://girikk-inc.github.io/skadis/)
 
@@ -8,7 +8,7 @@
 
 ## 5種類のパネル · 600 × 640 mm
 
-[A1 · 3MF](Pegboard-5-types-A1.3mf) · [穴あけ位置図 · PDF](Assembly-600x640.pdf)
+[A1 · 3MF](../Pegboard-5-types-A1.3mf) · [穴あけ位置図 · PDF](../Assembly-600x640.pdf)
 
 パネル × 9 · スペーサー × 16 · 長穴の縁幅 8 mm
 
