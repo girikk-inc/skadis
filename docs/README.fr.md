@@ -1,4 +1,4 @@
-[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
 # SKÅDIS · [Générateur de panneaux](https://girikk-inc.github.io/skadis/)
 
@@ -8,7 +8,7 @@ Saisissez les dimensions du mur, choisissez l’imprimante et la buse, puis tél
 
 ## Cinq types de panneaux · 600 × 640 mm
 
-[A1 · 3MF](Pegboard-5-types-A1.3mf) · [Plan de perçage · PDF](Assembly-600x640.pdf)
+[A1 · 3MF](../Pegboard-5-types-A1.3mf) · [Plan de perçage · PDF](../Assembly-600x640.pdf)
 
 Panneaux × 9 · Entretoises × 16 · Marge des fentes 8 mm
 
