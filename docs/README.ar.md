@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [مولّد الألواح](https://girikk-inc.github.io/skadis/)
+# مولّد الألواح
+
+[افتح المولّد](https://girikk-inc.github.io/skadis/)
 
 أدخل أبعاد الجدار واختر الطابعة والفوهة ثم نزّل ملف 3MF ومخطط الحفر. تتم الحسابات في المتصفح. افتح الملف كمشروع في Bambu Studio وتحقق من الإعدادات قبل التقطيع.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 لغة · 15 ملف تعريف لطابعات Bambu Lab · mm / in · أكثر من 36 منصة — ZIP
 
 ## خمسة أنواع من الألواح · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 اطبع كل منصة من ١ إلى ٤ مرتين، والمنصتين ٥ و٦ مرة واحدة لكل منهما. تتكرر الأرقام، لذا أدر النسخة الثانية ١٨٠ درجة ليشير السهم إلى الأسفل. للحصول على أرقام منفصلة اضبط هامش الفتحات على ٨ مم.
 
-| منصات الطباعة | ↑ | ↓ 180° |
+| منصات الطباعة | النسخة الأولى ↑ | النسخة الثانية ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

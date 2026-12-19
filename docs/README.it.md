@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Generatore di pannelli](https://girikk-inc.github.io/skadis/)
+# Generatore di pannelli
+
+[Apri il generatore](https://girikk-inc.github.io/skadis/)
 
 Inserisci le dimensioni della parete, scegli stampante e ugello e scarica il 3MF e lo schema di foratura. Il calcolo avviene nel browser. Apri il 3MF come progetto in Bambu Studio e controlla le impostazioni prima dello slicing.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 lingue · 15 profili per stampanti Bambu Lab · mm / in · Oltre 36 piatti — ZIP
 
 ## Cinque tipi di pannello · 600 × 640 mm
 
@@ -14,7 +17,7 @@ Pannelli × 9 · Distanziali × 16 · Margine delle asole 8 mm
 
 Stampa due volte i piatti 1–4 e una volta i piatti 5 e 6. Ruota le seconde copie di 180° con la freccia verso il basso. I codici si ripetono. Per numeri univoci imposta il margine delle asole a 8 mm.
 
-| Piatti di stampa | ↑ | ↓ 180° |
+| Piatti di stampa | Prima copia ↑ | Seconda copia ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

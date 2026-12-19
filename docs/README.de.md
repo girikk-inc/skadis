@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Plattengenerator](https://girikk-inc.github.io/skadis/)
+# Plattengenerator
+
+[Generator öffnen](https://girikk-inc.github.io/skadis/)
 
 Wandmaße eingeben, Drucker und Düse wählen und 3MF und Bohrplan herunterladen. Die Berechnung erfolgt im Browser. Die 3MF in Bambu Studio als Projekt öffnen und vor dem Slicen die Einstellungen prüfen.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 Sprachen · 15 Druckerprofile für Bambu Lab · mm / in · Über 36 Druckplatten — ZIP
 
 ## Fünf Plattentypen · 600 × 640 mm
 
@@ -14,7 +17,7 @@ Platten × 9 · Abstandhalter × 16 · Randabstand 8 mm
 
 Druckplatten 1–4 zweimal drucken, 5 und 6 einmal. Zweite Exemplare um 180° drehen, Pfeil nach unten. Die Kennzeichnungen wiederholen sich. Für eindeutige Nummern 8 mm Schlitzabstand zum Rand wählen.
 
-| Druckplatten | ↑ | ↓ 180° |
+| Druckplatten | Erstes Exemplar ↑ | Zweites Exemplar ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

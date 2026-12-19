@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Генератор панелей](https://girikk-inc.github.io/skadis/)
+# Генератор панелей
+
+[Відкрити генератор](https://girikk-inc.github.io/skadis/)
 
 Введіть розміри стіни, виберіть принтер і сопло. Завантажте 3MF і схему свердління. Розрахунок виконується у браузері. Відкрийте 3MF як проєкт у Bambu Studio та перевірте параметри перед нарізанням.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 мов · 15 профілів принтерів Bambu Lab · mm / in · Понад 36 столів — ZIP
 
 ## П’ять типів панелей · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 Надрукуйте столи 1–4 двічі, 5 і 6 один раз. Другі примірники поверніть на 180° стрілкою вниз. Маркування повторюється. Для окремих номерів задайте відступ паза 8 мм.
 
-| Столи | ↑ | ↓ 180° |
+| Столи | Перший примірник ↑ | Другий примірник ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

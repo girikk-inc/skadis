@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [طراحی پنل](https://girikk-inc.github.io/skadis/)
+# طراحی پنل
+
+[باز کردن ابزار](https://girikk-inc.github.io/skadis/)
 
 ابعاد دیوار را وارد کنید، چاپگر و نازل را انتخاب کنید و فایل 3MF و نقشهٔ سوراخ‌کاری را بگیرید. محاسبات در مرورگر انجام می‌شود. فایل را به‌صورت پروژه در Bambu Studio باز کنید و پیش از لایه‌بندی تنظیمات را بررسی کنید.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+۱۶ زبان · ۱۵ پروفایل چاپگر Bambu Lab · mm / in · بیش از ۳۶ صفحه — ZIP
 
 ## پنج نوع پنل · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 صفحه‌های ۱ تا ۴ را هر کدام دو بار و ۵ و ۶ را یک بار چاپ کنید. شماره‌ها تکراری‌اند. نسخهٔ دوم را ۱۸۰ درجه بچرخانید تا فلش رو به پایین باشد. برای شماره‌های مجزا فاصلهٔ شیار تا لبه را روی ۸ میلی‌متر تنظیم کنید.
 
-| صفحه‌های چاپ | ↑ | ↓ 180° |
+| صفحه‌های چاپ | نسخهٔ اول ↑ | نسخهٔ دوم ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

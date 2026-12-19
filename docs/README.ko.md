@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [패널 생성기](https://girikk-inc.github.io/skadis/)
+# 패널 생성기
+
+[생성기 열기](https://girikk-inc.github.io/skadis/)
 
 벽 치수를 입력하고 프린터와 노즐을 선택한 후 3MF와 타공 도면을 내려받으세요. 계산은 브라우저에서 진행됩니다. Bambu Studio에서 3MF를 프로젝트로 열고 슬라이싱 전에 설정을 확인하세요.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16개 언어 · Bambu Lab 프린터 프로필 15개 · mm / in · 플레이트 37개 이상 — ZIP
 
 ## 패널 5종 · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 1~4번 플레이트는 각각 두 번, 5번과 6번은 각각 한 번 출력하세요. 두 번째 사본은 번호가 같으므로 화살표가 아래를 향하도록 벽면에서 180° 돌리세요. 개별 번호가 필요하면 슬롯 여백을 8 mm로 설정해 다시 생성하세요.
 
-| 빌드 플레이트 | ↑ | ↓ 180° |
+| 빌드 플레이트 | 첫 번째 ↑ | 두 번째 ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

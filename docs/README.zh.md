@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [洞洞板生成器](https://girikk-inc.github.io/skadis/)
+# 洞洞板生成器
+
+[打开生成器](https://girikk-inc.github.io/skadis/)
 
 输入墙面尺寸，选择打印机和喷嘴，下载 3MF 文件和钻孔图。计算在浏览器中完成。在 Bambu Studio 中将 3MF 作为项目打开，切片前请检查设置。
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 种语言 · Bambu Lab 15 种打印机配置 · mm / in · 超过 36 个打印盘 — ZIP
 
 ## 五种面板 · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 第 1–4 盘各打印两次，第 5、6 盘各打印一次。第二份的编号与第一份相同，请在墙面内旋转 180°，使箭头朝下。如需独立编号，请将槽孔边距设为 8 毫米并重新生成。
 
-| 打印盘 | ↑ | ↓ 180° |
+| 打印盘 | 第一份 ↑ | 第二份 ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

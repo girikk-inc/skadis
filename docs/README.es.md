@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Generador de paneles](https://girikk-inc.github.io/skadis/)
+# Generador de paneles
+
+[Abrir el generador](https://girikk-inc.github.io/skadis/)
 
 Introduce las medidas de la pared, elige impresora y boquilla y descarga el 3MF y la guía de perforación. El cálculo se realiza en el navegador. Abre el 3MF como proyecto en Bambu Studio y revisa los ajustes antes de laminar.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 idiomas · 15 perfiles de impresora de Bambu Lab · mm / in · Más de 36 placas — ZIP
 
 ## Cinco tipos de panel · 600 × 640 mm
 
@@ -14,7 +17,7 @@ Paneles × 9 · Separadores × 16 · Margen de ranura 8 mm
 
 Imprime las placas 1–4 dos veces y la 5 y la 6 una vez. Gira las segundas copias 180° con la flecha hacia abajo. Las etiquetas se repiten. Para numeración individual, usa un margen de ranura de 8 mm.
 
-| Placas de impresión | ↑ | ↓ 180° |
+| Placas de impresión | Primera copia ↑ | Segunda copia ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

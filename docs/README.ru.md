@@ -1,20 +1,25 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Генератор панелей](https://girikk-inc.github.io/skadis/)
+# Генератор модульных панелей
 
-Введите размеры стены, выберите принтер и сопло. Скачайте проект 3MF и карту сверления. Расчёт выполняется в браузере. Откройте 3MF как проект в Bambu Studio и проверьте настройки перед нарезкой.
+[Открыть генератор](https://girikk-inc.github.io/skadis/)
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+Введите размеры стены, выберите принтер и сопло. Скачайте проект 3MF и карту сверления. Расчёт выполняется в браузере.
 
-## Пять типов панелей · 600 × 640 mm
+Откройте 3MF **как проект** в Bambu Studio и проверьте настройки перед нарезкой.
+
+16 языков · 15 профилей принтеров Bambu Lab · мм / дюймы · Больше 36 столов — ZIP
+
+## Пять типов панелей · 600 × 640 мм
 
 [A1 · 3MF](../Pegboard-5-types-A1.3mf) · [Монтажная карта · PDF](../Assembly-600x640.pdf)
 
-Панели × 9 · Ножки × 16 · Отступ паза 8 mm
+Панели × 9 · Ножки × 16 · Отступ паза 8 мм
 
 Напечатайте столы 1–4 дважды, 5 и 6 один раз. Вторые экземпляры поверните на 180° стрелкой вниз. Маркировка повторяется. Для индивидуальных номеров задайте отступ паза 8 мм.
 
-| Столы | ↑ | ↓ 180° |
+| Столы | Первый экземпляр ↑ | Второй экземпляр ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

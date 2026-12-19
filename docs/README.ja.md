@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [パネル作成ツール](https://girikk-inc.github.io/skadis/)
+# パネル作成ツール
+
+[作成ツールを開く](https://girikk-inc.github.io/skadis/)
 
 壁の寸法を入力し、プリンターとノズルを選択して、3MF と穴あけ図をダウンロードします。計算はブラウザー内で行います。Bambu Studio で 3MF をプロジェクトとして開き、スライス前に設定を確認してください。
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16言語 · Bambu Lab 15種類のプリンタープロファイル · mm / in · 37枚以上のプレート — ZIP
 
 ## 5種類のパネル · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 プレート1〜4は各2回、5と6は各1回印刷します。2枚目は同じ番号なので、壁面に沿って180°回し、矢印を下に向けます。個別に番号を付けるには長穴の端からの余白を8 mmにして再生成してください。
 
-| プレート | ↑ | ↓ 180° |
+| プレート | 1枚目 ↑ | 2枚目 ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

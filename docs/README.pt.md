@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [Gerador de painéis](https://girikk-inc.github.io/skadis/)
+# Gerador de painéis
+
+[Abrir o gerador](https://girikk-inc.github.io/skadis/)
 
 Informe as medidas da parede, escolha a impressora e o bico e baixe o 3MF e o guia de furação. O cálculo ocorre no navegador. Abra o 3MF como projeto no Bambu Studio e confira os ajustes antes de fatiar.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 idiomas · 15 perfis de impressoras Bambu Lab · mm / in · Mais de 36 mesas — ZIP
 
 ## Cinco tipos de painel · 600 × 640 mm
 
@@ -14,7 +17,7 @@ Painéis × 9 · Espaçadores × 16 · Margem da fenda 8 mm
 
 Imprima as mesas 1–4 duas vezes e as mesas 5 e 6 uma vez. Gire as segundas cópias 180° com a seta para baixo. As etiquetas se repetem. Para numeração individual, use margem de 8 mm para os rasgos.
 
-| Mesas de impressão | ↑ | ↓ 180° |
+| Mesas de impressão | Primeira cópia ↑ | Segunda cópia ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |

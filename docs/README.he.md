@@ -1,10 +1,13 @@
-[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md)<br>
+[Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
-# SKÅDIS · [מחולל לוחות](https://girikk-inc.github.io/skadis/)
+# מחולל לוחות
+
+[פתיחת המחולל](https://girikk-inc.github.io/skadis/)
 
 הזינו את מידות הקיר, בחרו מדפסת ודיזה והורידו קובץ 3MF ומפת קידוח. החישוב מתבצע בדפדפן. פתחו את הקובץ כפרויקט ב־Bambu Studio ובדקו את ההגדרות לפני הפריסה לשכבות.
 
-16 🌐 · 15 Bambu Lab · mm / in · > 36 → ZIP
+16 שפות · 15 פרופילים למדפסות Bambu Lab · mm / in · מעל 36 משטחי הדפסה — ZIP
 
 ## חמישה סוגי לוחות · 600 × 640 mm
 
@@ -14,7 +17,7 @@
 
 הדפיסו את משטחי ההדפסה 1–4 פעמיים ואת 5 ו־6 פעם אחת. הסימון חוזר על עצמו. סובבו את העותק השני ב־180° כך שהחץ יפנה למטה. למספור נפרד הגדירו מרווח של 8 מ״מ מקצה החריץ.
 
-| משטחי הדפסה | ↑ | ↓ 180° |
+| משטחי הדפסה | עותק ראשון ↑ | עותק שני ↓ 180° |
 |---|---|---|
 | 1 | A1 | C3 |
 | 2 | A2 | C2 |
