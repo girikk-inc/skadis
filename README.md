@@ -1,3 +1,5 @@
+[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+
 # Modular pegboard generator
 
 [Open the generator](https://girikk-inc.github.io/skadis/)
@@ -31,3 +33,6 @@ Personal, non-commercial use only for the original designs and outputs. No permi
 Printer, process and material presets, including machine G-code, are derived from [Bambu Studio](https://github.com/bambulab/BambuStudio/tree/master/resources/profiles/BBL) 02.09.01.70 by Bambu Lab and contributors. The generator combines and customizes these profiles. [Upstream license](https://github.com/bambulab/BambuStudio/blob/master/LICENSE).
 
 Independent project. No affiliation with IKEA or Bambu Lab. SKÅDIS is used to identify accessory compatibility.
+
+
+[Boosty](https://boosty.to/girikk)
