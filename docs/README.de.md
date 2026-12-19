@@ -1,4 +1,4 @@
-[English](README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
+[English](../README.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Português](README.pt.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Polski](README.pl.md) · [Türkçe](README.tr.md) · [简体中文](README.zh.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [עברית](README.he.md) · [فارسی](README.fa.md) · [العربية](README.ar.md)
 
 # SKÅDIS · [Plattengenerator](https://girikk-inc.github.io/skadis/)
 
@@ -8,7 +8,7 @@ Wandmaße eingeben, Drucker und Düse wählen und 3MF und Bohrplan herunterladen
 
 ## Fünf Plattentypen · 600 × 640 mm
 
-[A1 · 3MF](Pegboard-5-types-A1.3mf) · [Bohrplan · PDF](Assembly-600x640.pdf)
+[A1 · 3MF](../Pegboard-5-types-A1.3mf) · [Bohrplan · PDF](../Assembly-600x640.pdf)
 
 Platten × 9 · Abstandhalter × 16 · Randabstand 8 mm
 
